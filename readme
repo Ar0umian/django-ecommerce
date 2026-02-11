@@ -1,0 +1,30 @@
+# Django Project Setup
+
+## Create a new project : E-commerce
+
+```bash
+python3 -m venv myenv
+source myenv/bin/activate
+pip3 install django
+django-admin --version
+django-admin startproject name_of_your_project .
+cd name_of_your_project
+python manage.py migrate
+
+## Create a new app
+django-admin startapp name_of_your_app
+## After creating the app we need to add it to the INSTALLED_APPS in settings.py
+
+## Install Bootstrap 5 for Django
+pip3 install django-bootstrap-v5
+
+## Run the development server:
+source myenv/bin/activate
+python manage.py runserver
+
+
+##quit the server:
+CTRL + C
+deactivate
+
+## الكود يستخدم للاعداد المشروع والمسارات اي لا نعدل ولكن ننشيء تطبيق جديد ونربطه بالمشروع
